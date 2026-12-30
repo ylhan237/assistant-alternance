@@ -1,0 +1,6 @@
+{
+  "smartrecruiters": ["Alten", "SopraSteria1", "Devoteam", "Inetum2", "Scalian", "Talan", "Wavestone1", "Veolia", "Sia", "Ubisoft2", "Accor", "Eurofins", "Meritis", "Boulanger", "Kiabi", "BoschGroup", "Mazars", "Believe", "SEPTEO", "GenerixGroup"],
+  "greenhouse": ["datadog", "artefact", "mirakl", "ivalua", "dataiku", "algolia", "DecathlonTechnology", "shiftTechnology", "Squad"],
+  "lever": ["theodo", "contentsquare", "swile", "brevo", "blablacar", "doctrine", "ippon", "scaleway", "ekimetrics", "vestiairecollective", "lumapps", "younited"],
+  "ashby": ["alan", "dust", "nabla", "pennylane", "photoroom", "qonto", "swan", "ledger", "poolside", "filigran", "wescale"]
+}
